@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/ibama_embargos-mcp",
+  "title": "IBAMA Embargos",
+  "description": "Issues the environmental embargo clearance from IBAMA for a person or company from the CPF or CNPJ. ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/ibama_embargos-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_ibama_embargos"
+    }
+  ]
+}
